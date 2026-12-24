@@ -1,0 +1,331 @@
+dataset_fr/wav_fr/expr_chap_s01_0004.wav|dajœʁ pɑ̃seʒ tu ʃəmɛ̃ ʁamɛn ɑ̃n øʁɔp e la likɔʁn səʁa asez ɛmabl puʁ mɑ̃tʁɛne vɛʁ le koːt də fʁɑ̃s sə diɲ animal sə lɛsʁa pʁɑ̃dʁ dɑ̃ le mɛʁ døʁɔp puʁ mɔ̃n aɡʁemɑ̃ pɛʁsɔnɛl e ʒə nə vø pa ʁapɔʁte mwɛ̃ dœ̃ dəmimɛtʁ də sa albaʁd divwaʁ o myzeɔm distwaʁ natyʁɛl|0|fr
+dataset_fr/wav_fr/expr_chap_s01_0010.wav|sə ɡaʁsɔ̃ avɛ tʁɑ̃t ɑ̃z e sɔ̃n aːʒ etɛt a səlyi də sɔ̃ mɛtʁ kɔm kɛ̃z ɛt a vɛ̃ kɔ̃ mɛkskyz də diʁ ɛ̃si kə ʒavɛ kaʁɑ̃t ɑ̃|0|fr
+dataset_bbj/wav/common_voice_bbj_41212939.wav|gɔ cwǝlɔ_r a kə yɔ_h o_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41212940.wav|gwanɔ_hm sʉ_r co'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41212941.wav|ka nɛ_h ywə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41212942.wav|di_h mu_r' tyə_h' vʉ_r tə_hm la_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41212943.wav|pu_h dja_hp sɔ_hmɔ_hsi_l bi_r kətu_h' nə mo bi_r ghə_h ma hɔgnə m gaə_fkə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213033.wav|"o_h jɔ mtap shyə, matp lɔba, mtap gwəp nɔm."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213034.wav|a_h wə_h cəŋ gaə_f zhyə_h mlwa_f mo ya_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213035.wav|e_f gɔ yɔ_h gɛgho.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213036.wav|sə_hso_f gaə_f wə_h cə_hŋ pʉə_h tyə_h?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213037.wav|po_h fi_hŋ nə ntɔ_rknyə_h a_h ta_h' lu' a ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213093.wav|a_h gɔ cəcə_r pɔ ŋkhə pɔ ghɔm cyə mləŋtə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213094.wav|dzə_rshyə cwə pə_h si_r shyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213095.wav|mlu' pə_h si ci_hci_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213096.wav|ne_h ghə_lm fi_fsi.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213097.wav|nwə_h shyə cəcə_f mo_lnə_lŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213023.wav|a_h pə_h po' bə_h a_h kɔ'ɔ buŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213024.wav|kwa_h bu_hŋ msɛ pfʉ a_h giŋ a_ha pua_h ja_hp.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213025.wav|gaə_f cə_hŋ nə pə cyə_hnyə_l ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213026.wav|e_h tsʉ_h dyə_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213027.wav|mthə_h fa' bə_h kanada tə_h jɔm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213177.wav|pṵ shiŋnyə shwə nta_rp məku' tə_h byap kwɛ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213179.wav|pə_h o_r gɔ kwipnyə yəŋ ma.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213180.wav|fo' nə_f kwəpnyə tyɔ_h' yɔ_hm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213181.wav|pu_h dəŋdzə kwaktə jyədyə_r nə_h mjwi_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213183.wav|mo ghə_l gɛ_lnyamə_fjyə_l m gaə_fkə_l ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213078.wav|fo_h a_h jo.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213079.wav|ta'a kamwa wə_h shu'tə pə_rkhʉ_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213080.wav|ba_f yə e_h pu cu'tə nə_h tso_r guŋ a_h wa_hp jʉ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213081.wav|ma_h'a guətio nɛ msɛ ta_f bu' pfʉ nə_h biŋ nkɛ_r jap.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213082.wav|la_ltə_l pi_hpa_l kɔ_ft bə kʉ_hʉ_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213123.wav|bə_h mamjwi_r yəŋgaə_h ti'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213124.wav|a_h ghə_h la_r bə a_h pə wu_fsi_lne_fk nə ta_h' hɔgnə lwa_f ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213125.wav|pu_h ghəm shu_hŋ də_h e gɔ kuŋ bu_ftə e.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213126.wav|a_h wə cə_hŋ ghə_h ghɔm bi_r lɔ_hya_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213127.wav|ta_flo_hm cə_hŋ fa' kə_hkɔ_h tə bwa_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213165.wav|gaə_f wə_h cəŋ nə_h zhi_h'tə mnwə mlwa_f nə pə_hm səku_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213166.wav|ya_f nə ghə mtsʉ' fa' gwigwyə pə_h giŋ kwa' pə_hpuŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213167.wav|mo_l pə_h nə_h niŋ kap e_h cʉm khətʉɔ_r cə_lŋtə cwa mpfʉ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213168.wav|gaə_f fi_hŋ nə_h yo krə_htwɔ_l nə mə_fsi_hŋ a ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213169.wav|a_h pə_h cəŋ gaə_h pu_h lə_h ci fa_f'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213048.wav|dzɔp təŋ dyə e_h cʉm ca'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213049.wav|bə_fŋ wə_h nkwɔ'nyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213050.wav|nɔk ma' bə_lm mpa' mə_hgɔp a_ha.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213051.wav|ŋwə_rŋwə pe_h te_h biyɛ pəjwi_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41213052.wav|nə_h fa' kap tə_h gwim tə_h bə_h mu pfə ŋwə pə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41301766.wav|po kəm tsʉ' shyəfəka_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41301768.wav|nwə gho_l si.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41301769.wav|mariama bə go_l bə e_h byəpnyə nəŋ ku_lŋ nə kwa mzə kɔ_rm nti_fti_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41301771.wav|gaə_r kuŋ na' cɛ_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41301773.wav|ca_r' nə_h cwa_f mə_hjyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539107.wav|sɔ_h' bo_f' kwyə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539108.wav|gae_f wə_h cə_hŋ mtsə_htsʉ_f tə tʉ_lmtə_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539109.wav|mtəŋla_r' bə_h kamerun gha_fm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539110.wav|po_h ntɔ_rknyə_h a mlwa_f məjyə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539111.wav|ba_r wələ_h wə_h fa' yə a_h cyə bi_r lə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539138.wav|mə_hgɔp yə gɔ ti_r ma' khi_f po_r a_h pu_h tə_fŋtə wa_hp.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539139.wav|kətu_h məjyə_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539140.wav|ghɔm dɔkɔ_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539141.wav|gaə_f mə_lm ŋkap a dyə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41539142.wav|"bə_h a pu_h ni_hŋ a cɛ_h, lwa_f cʉ_h gaə_fkə_h ?"|1|bbj
+dataset_bbj/wav/common_voice_bbj_41208419.wav|ha_h pla_fŋ ti_hsuŋ bə_fm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41208421.wav|e_h bə_h jəŋ myiyi_l mnɔm gɔ ghɛ mɔkcʉ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41208423.wav|mco' bə si cici_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41208424.wav|pu_h ja' shyə nə_h nə sʉ_f mɔk la_rtre_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41208425.wav|e_r pa_h fi_hpa.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41210156.wav|ta_fla_h pə_h jʉ_l pɔmnə_hŋ ti_fsuŋ mtsʉ_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41210157.wav|kuŋnyə bə_h ywə_h bə_h a_h puŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41210159.wav|nə_h yo_h mpu'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41210160.wav|kwə_l mə_htwa_f nə_h tu_r cə_l mə_hjyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41210161.wav|mghɔm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41224218.wav|pu_h fiŋ po_rtsə tə_h jɔm dəmsim.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41224219.wav|guŋ po a_h bɛ wɛ gɔ ghə cyə_rpa' la_r' pu_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41224220.wav|mta_h'shyə pə_h si bə_h bmnyə cʉm guŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41224221.wav|pu_h si_hŋ mhɔgnə lwa_f gaə_fkə_l ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41224222.wav|dyə_h cəŋ gɛ_h pə_htə_hpfaə_fba_lp.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356144.wav|pu_h gəm e_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356145.wav|ba_f monə_rŋ ka_fp hwə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356146.wav|pyə a pu_h lɔ_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356147.wav|nə_h cwɛ' kwɛ_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356193.wav|e_r mi_ltə_l ywə_rtsʉ_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356194.wav|gaə_f fi_hŋ nə_h pə_h ŋka_hp səku_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356195.wav|"ma_h'a də_hyɔ'ɔ nɛ lɛ_rsi, pua_h na' biyɛ."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356196.wav|a_lvyɔ_rŋ (musə_lŋ) pə_h ta_f mthə_h kɛbəŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41356197.wav|pu_h kwi_rshyə tə_h pfaə_h bəŋnaə_h yeso.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367365.wav|mu_h ko_h la_h' tyɛ_h' ɔ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367366.wav|giŋ gaə_f zhyə_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367367.wav|dəŋ nə_h lɔ_fmdyə_r bə yaəsʉ_h'ʉ' ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367373.wav|mə_hna_rmgo' dyə_r fe_h mbʉ myə_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367378.wav|tsa_hm si_fca'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367464.wav|mnwə_l nə_h ba' tsə_h shɔ_hp bə kə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367465.wav|cɛnyə mə_fsi_hŋ pə_h giŋ də_lm mə_hjyə mtʉɔ_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367466.wav|pu_h ghə_h m gaə_fkə_h tə lwɔ' mca_lm mtɔ_r mɔ_hk.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367467.wav|pu_h pə_h gɔ ya' nə_h nwɔk mapi_rpi.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367468.wav|pu_h və_f tɛsta_hmaŋ m gaə_f ke_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367483.wav|gaə_f wə_h cə_hŋ mnwə_l nə mlwa_r dwɔ_l' po_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367484.wav|musango lə kə_hka_h cʉm ghɛ_h naə_r sɛnyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367485.wav|pu_h ghə_h mla_r tə ghə_h ɔ_hda_l tə sɔ' bə_lŋ mo nə thə_f mo ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367486.wav|yəmu' cwəp mɔk la_rtre_h bə_h fə_lfa_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367487.wav|ywə_h mlwa_f euthanasie bə_h kʉ_hʉ_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367503.wav|pu_h jo_h mdzə_h hə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367505.wav|"pejwi_r sʉ bɔle_h, tə_h pə_hbɛ ka_f la' sʉ bə_h o'o."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367508.wav|ta_hgnə pə_h nkwi_f nyə_h və e_h tə_h nə_h su_r liŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367510.wav|pu_h ghə_h m gaə_fkə_h tə po_h' sim ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41367512.wav|shə wə_h danyə ba_f gu'dzʉ ham tə_h la' co' nkap ya_hp.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348792.wav|gɔ_h dəm ku_fŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348794.wav|nə_h də_htə_h mo.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348797.wav|mta_fp myə_h pɛ_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348799.wav|gaə_f wə_h cə_hŋ gwə krə_htwɔ_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348802.wav|kwa_h tsə_ftsʉ_r bə_h kamerun tə jɔm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348871.wav|mə_hko' təm nə_h bə_h yə_r gɛ la_r'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348873.wav|nə_fkə_hlə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348875.wav|gɛ_lla_l'tə_l ŋwak səku_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348876.wav|fo tə pu_h dɔ_h e a mi_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348880.wav|nə_h cwa_lmnwə bə_h a_h ka_h puŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348948.wav|pu_h də_h gɛgho_l nə_h gɔ lɔ_hkta.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348949.wav|a_r buŋ gaə_f mo ghɔ_lm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348950.wav|nə_h sa_h' nwə dhʉ_r kɔ_rt bə kʉ_hʉ_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348952.wav|e_r ka zhyə_h nə_h səso_f mo_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41348954.wav|tə_h da'gaə_h a_h_h pə_h bə_h gho_l tsʉnyə_f e_h tɛ' bə_h e_h gɔ swəp sya_hp nə_h e_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349210.wav|"pyə gɔ tʉ thə_h pya_f, thə_h bɛ piŋ ghə thə_h puma_h."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349212.wav|mu_fgɔ_rp be dyə_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349213.wav|po_h pa_hk a ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349214.wav|pyə gɔ təm wɔ muyɔ'ɔ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349215.wav|pə_hbɛ dak kwyə biŋ jəŋ bvʉm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349617.wav|vʉ_f mo pɔpɔ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349620.wav|mo_l ko_r mə_htwa_f a_h ghɔ cʉ_r e_h tsʉ' yə e_h kə bə_h wə_h dəm nə a_ha.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349622.wav|ka_hba_l yə mmwə pɔ_hkpə lə_h gə kwa a_h tə yə ya_hp ci pə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349624.wav|mo wə_h him a.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41349627.wav|gɔpna' kanada ghə tə a_h puŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41352524.wav|jə_fŋbvʉm ke_h shwɔ' nku'kɛ ma'a məgnə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41352525.wav|bo'gwyə_r nəŋ bə_h kḥʉ twɔ'tə cʉm vo_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41352526.wav|"tə_h da'gaə_h e_h nɔ_fk e_h bə_h tə_h ghəm, bə_h a_h gɔ cʉ' pə_h ywə dyɛ'."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41352527.wav|kwa' yʉ ta'_ha kamwa' nɛ bɛ_l kə_hlʉŋ bap.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41352528.wav|gaə_f wə_h cəŋ nə_h ghɔm bi_f dile_hktɛ_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256047.wav|ja'shɛ ta_fm pe thə_h shə po_r bə_h niŋ pyəshə dyə cɛ_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256048.wav|pu_h də pə_hləŋ kwe_h thə_h pa'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256051.wav|bə_h nə_h_h kwi' ŋu'tə mə_rsiŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256053.wav|ko_h dyəci nəŋ djo_h po_htsə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256054.wav|gaə_f fi_hŋ nə_h yo_h pu_h a ŋka_fp gʉɔ_l a ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256524.wav|pu_h fi_hŋ nə_h ŋkwi_htə_h a nə mnwə lwa_f a ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256525.wav|me_rkʉ dyə_r nkɔp biyɛ_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256526.wav|yə_hŋ bə_h ca_h tsɔk.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256527.wav|shə_h lə_h bə_h myə_r pə_h bɛ shə_h pə_h myə pəjwi_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256528.wav|tya_rshyə bə_h to_rpe_r pyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256619.wav|yə tsʉʼ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256621.wav|nə_h pʉ_hmtə_l pɔ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256623.wav|tə_h da'gaə_h_h o_h lə_h msə_fnyə fəŋ mə_htwa_f bə_h bə a_h cwə_h guŋ mə_hjyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256624.wav|zhyə mkɔ_l guŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256625.wav|mghɛla'tə wə_h da' gɔpna_r'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256760.wav|a_h bə_h ya_hp tsʉ' hya_rtə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256761.wav|pu_h miŋ nə_h nwə_fp ca_h' biŋ bəm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256762.wav|ga_hp hwə_r mə_rdzə tə_h bə_h e_h sa' tə_h cyə mə_rdzə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256764.wav|mnwə_f pe_h mla_r'mla_f' bə wə_h sa_h'tə mtuŋdyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256765.wav|pu_h jo_h kwɛ_h hə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256849.wav|mfo pyə wa_hp lə_r fə_h mpfʉ_h a.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256850.wav|mlwa_f gɛ hɔhɔ bə kʉ_hʉ_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256852.wav|pu_hkwəp bə_h yə a_h to_rkwəp ŋwəp shyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256854.wav|pə_h dɔkɔ_h le_h sɔ' lɔ'ɔ fʉtə mta_r'a pɔ_hkpə də ca_r' tsap.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256855.wav|bə_h waə_hlə_h gɔ ti cwɔ' yə mo_l yə e_h kuŋ e_h a_ha.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256951.wav|ta_fmbɛ_f yə_fŋ ghə_l gʉ_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256954.wav|e_r kəm dyə_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256955.wav|a_h bə_h wɛ mdzə_r bə_h pu_h ma_h' məta_f si nuŋ mdzə_r dəm o.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41256957.wav|e_h_h tə_h bə_h hwə_h kwə_r ywə mo_l pə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269470.wav|ta_lm cɛ_h mo nə ghwi_hm dəpa_h' bə sʉ_h'u_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269473.wav|e_r yo_h syap.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269475.wav|tak po_h'o.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269478.wav|pyə gɔ ti_r nə_h tʉ vu vyə ga_r mshwə ham.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269481.wav|a_h ghə_h la_r tə_h si_hŋ gaə_f pu_h ca_lm dyə_f ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269573.wav|wa_hp pə_h mpfʉəŋkəŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269574.wav|gʉɔ_h jyə sa_rk.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269575.wav|wa_hp gɔ awɛ_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269576.wav|po pyə wa_hp kwitə_h a_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41269577.wav|zhi'tə nə_h nɛ_h cəŋ la_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41432517.wav|kɛ mo_rnəŋ wə_h miŋ səku jak fa' tə_h bə_h wə_h jwɔk pə_h la_r'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41432518.wav|e_h su_r liŋ di_h nə_h gɔ sim fiŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41432519.wav|nə_h kwəpnyə_h pʉə_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41432520.wav|mghɛ_rvə_h wə_h shimnyə po_rm səku mfʉ_r pua_h bɔ'ɔ nə_h kam fa'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443278.wav|dɔkɔ_h zhyə_rtə mpa_f' səŋgɔp a_ha.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443279.wav|nə_h ta_h'a gwa_rnɔm cwɔ' mca_r'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443280.wav|e_r nəŋ yɔ_h mso_r pyə_h be wa_hp pya_hp ə_h tə bwa.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443282.wav|kwa vʉ_r ntə_rm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443317.wav|mə_hko' gə_fm mə_hgɔp tə_h bəm cə_fŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443318.wav|pu_h lə_h bə_h kyəŋtə biyɛ shya_f mə_hgə_hsa_hm nə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443319.wav|naə_htʉɔ_f cwətə bə_h bi mo e_h ka'nyə yə_r tsʉ' gɔ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443320.wav|mo kwimshyə tə dɔmdyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443321.wav|ŋɔ_rtwo_fm jə_hŋ vʉ_hm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443493.wav|bə_h wə_hlə_h jʉ' a_h mnaə e_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443494.wav|a_h bə_h a_h_h puŋ gaə_h mo_l cwətə jɔ mzhinyə gho_l e_h wuŋ ciŋnyə lɔ_hkta.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443495.wav|bəŋ ka nə_hŋ e_h a_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443496.wav|nə_h cɔmdzənyə bə_h a_h puŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443497.wav|pyə ka_r ghə_l bwa_hnyə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443503.wav|"pu_h də_h tsə_f, dʉ_rdʉm pua_h pu'msɛ_h nə_h gɔ to'o cwəp."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443504.wav|gaə_r gɔm go_r nə_hkɛ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443505.wav|mcə_fŋ guŋ yəŋ bə_h kə_h?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443506.wav|gaə_r zhyə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443507.wav|pu_h gɔ ka' msa'nyə nə_h de_h do_rthə la_fm kamerun.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443528.wav|yə_hŋ bə_h tyɛ' la' yɔ'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443529.wav|ba_f yʉ mjwi_r pə_h wə_h də khətʉɔ_r ke_h məghap e_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443530.wav|lə bɛ_h yəŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443531.wav|gɛ_h pə_htə_hpfaə_fba_lpp.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443532.wav|bəŋ lu_r mcə_l vi_lŋ shyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443567.wav|jʉəku_rku ba_h' kɔ e_h pə nə_h pu_r thə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443568.wav|bə_h nə_h zhu' twɔ'mcuŋ biŋ bəˊ nə_h jɔ sakdyə (te_hle_hvision).|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443572.wav|"po_rtsə fa' tsyə_r bə_h ga_r, su_r, nyə_rdwɔp biŋ gə kya_r."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41443573.wav|ywə_h kɔ_ft nə_h pə_hm mtɔ_r bə kʉ_hʉ_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444529.wav|pu_h də_h pə_h kənu' biŋ ghə bato_f sa_h' mə_rshyə pua_h ka_lmshyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444530.wav|po_h ntɔ_rknyə_h a mlwa_f po_htsə_h mo.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444531.wav|gaə_f wə_h cə_hŋ buŋbuŋ ti_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444533.wav|"pu_h bə_h wɛ bap tɛ bap gə_hnɔm, bap na', bap mə_rdzə, bap bwɔ'."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444534.wav|ka_lm shyə pə_h tam dɛtə gaə_h ka_rm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444556.wav|nə_h kwa_l mo_rnəŋ pua_h po_rtsə tə_h a_h twɔk ŋu'tə mə_htwa_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444558.wav|jyə nə kwəpnyə tso_h bə_h kə_h?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444561.wav|nə_h pfaə_f cəŋ la_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444563.wav|e_r zhyə_h nə_h nɔ_lm mo_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444564.wav|pu_h si_hŋ ghə_h mo ŋə_lm mo nə dɔ_h ne_r m gaə_fkə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444608.wav|nə_h te_h bya nə_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444609.wav|mo nə_h kwi_rshyə bə_h e_h ko doktrɛ gu'dzʉ maə_hta_h'a.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444610.wav|nə_h nwə_l mtʉɔmtʉɔ_l mlu_l' tə_h kwa mə_htwa_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444611.wav|dyə bu_fm bə_h bastos ba_fm nsymeyong.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444612.wav|e_f gɔ yɔ_h sʉə_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444673.wav|mariama ku_hŋ nə nyi_hŋ ŋwɛgnə ci_hciə_h mso_r pyə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444674.wav|"pə_hbɛ sʉ lɔŋ, biŋ ghə kam lɔŋ."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444675.wav|nə_h kə_hlə pu_h ham lusi nə_h gho gəgɛ ləgu' jɔ ghəŋ e_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444676.wav|pyə fi_l' kəŋ shyə ŋu_f' bapgu_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444677.wav|kə_hm pa' ku' pu_h ya' nə_h pəm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444707.wav|gɔpna' gɔ_r kaktʉɔ_f tə pe_h nkap ya_hp bɔ'ɔ awɛ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444708.wav|hapguŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444709.wav|sɔ_hmmo_l tə_h cicə pə_h tsɔk bə_h e_h la_rtə ko səku pə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444710.wav|mo_l tə_h ko mjwi_r do_r e_h pə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41444711.wav|bi_fŋ si_r gɔ cɔ_fsi.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562805.wav|nə_h ka_f mtsʉ_h' tə pwɔ_hk.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562807.wav|nwə gho_l si cʉm tu_hŋdyə_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562809.wav|a_h bə tyɛ' kwi_rshyə bə_h a_h mə_h ŋwɛ_rnyə gwyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562814.wav|pfʉ_htə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562815.wav|po_h ni_hŋ dyə_l di tsə_f twɔ_h'dyə_f ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562820.wav|ma_f nɔ_lmtə_h mu_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562822.wav|buŋbuŋ mlu' guŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562823.wav|mthə_h fa' bə_h pe_h tə_h jɔm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41562824.wav|pu_h gɔm msɛ bə_h pu cəŋtə_h nɛ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564041.wav|msɛ_r bə_h ywə_h nə_h bwa_f zhwenyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564042.wav|me_hku djouego wə_h shu' pu'msɛ ja_lp.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564060.wav|ta_f a tʉm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564061.wav|wa_hp lu_rŋ tə'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564062.wav|pu_h si_hŋ cɔ_hk nə mnɔ_lm m gaə_fkə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564082.wav|kʉɔ_r cwə_rtə_h nku_r' pu_h liŋ mlu' nə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564085.wav|cwə_h mtsʉ_h' si_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564089.wav|gɛla'tə kwa o_f kamerun.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564113.wav|mə_hjyə nə_h pə_h bə_h a_h təŋ mghʉm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564116.wav|a_h bə tyɛ' si_lm pə_hjwi_r təm ba_f'ba'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564121.wav|wa_hp wə_h nwə də_hpa_h' ŋkɔ_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564176.wav|yɔ_hjʉ_lm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564213.wav|e_h tə_h də_h yə_r gɔ a_h sak pə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564254.wav|mo_l də faə_h e_h pa' bəŋnaə_h e a_ha a_h hamtə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564282.wav|nə_h cwə_f cəcə_r mo_lnə_lŋ bə a_h tyɔ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564284.wav|e_r ka pfu_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564313.wav|pəpu_hŋ ta_f yɔ_hkpə_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564314.wav|dyə bu_fm bə_h tsʉ' ŋwɛnyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564362.wav|le click plus bə_h kwa' dyə bu_fm gwyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564365.wav|sɔʼpəpu_hŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564404.wav|mlwa_f mnwə nɔ_h guŋ pɔləti_rk bə kʉ_hʉ_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564428.wav|"mɔ_r cwə tə_h jɔ e_h bə_hm gɛ_l vɛnyə, tə_h ne_h yə pu_h zhwə e_h a_ha."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564461.wav|pu_h ma' da_fp də_lm mə_rshyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564462.wav|də_h ŋa_h'shwə_f nə_h bu_h' pfʉ nə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564493.wav|tsə_htsʉ_h tə allerge_lnes si a ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564494.wav|gɛ jyə_l ka_r sɔ_l'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564529.wav|kwi' pɔ pyə_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564548.wav|ta_hkpɔ' a_h bə e_h cwə fɛ ka'tə e_h nwə ghə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564550.wav|shwə kʉɔ dzənyə fə_rənyə gɛ e_h pɔ tʉ nə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564574.wav|a_h tu_htə_h gaə_fkə_h nə kəm mo gaə_f e_r hɔgnə lwa_f ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564626.wav|a_h du po' pa' a_h shwə kwi_ftsʉ' a_ha.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564630.wav|ta_h'a_r lə_h bə_h gɛ fʉə_fkəŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41564671.wav|ba_f pyə nə_h cwi'tə mcuŋ pə_h ya_hp pə si.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41565170.wav|nə_h pfaə_f cəŋ dɔ_hk.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41565192.wav|nə_h yɔ e_h tə_h bə_h pfə_h pə_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41565207.wav|khətʉɔ_r dzʉtʉɔ' bə_h a_h kwitə_h tɛ'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41565209.wav|pu_h ghə_l m gaə_fkə_h tə də mu_h mo dzə_h kɔ_ft ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41570186.wav|zhi'tə guŋ a_h jo.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460490.wav|ntɔ_hmtə_h mcuŋ mo_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460491.wav|gaə_f fi_hŋ nə_h ghə_h la_r tə to_h' hap lɔ_hmdyə_f ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460492.wav|shyə tɔ_hm pə_h yə e_h pu_h təŋ msi_r tə_h kə_lm nə_h a_ha.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460493.wav|gaə_f wə_h cəŋ gɛ ŋkwitə mlwa_f kyə fa_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460494.wav|mna_lm yə sim he_h a_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460501.wav|mo_l ka_hktʉɔ_r pu_h cwɔ' fa' e_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460502.wav|pu_h ko dyə səku ba_f wələ pe_h pʉə_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460503.wav|ma_h'a nuəmsi_r cu_h' pɔ_r'o.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460504.wav|a_h bə_h wə_h cəŋ gaə_h ba_f ya kɛ mo_l a_h tɔm ta' thə_h fa' tə_h a_h lɛ_rtə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460514.wav|gaə_f ghə ŋka_hp tə cyə o_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460515.wav|pejwi_r dzʉtʉɔ' bə_h wə_h te_h bʉə'ə _lma_hp cya pə_h pe_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460523.wav|pu_h si_hŋ sha_hn hɔ pi_hpa_l mlwa_f m gaə_fkə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460524.wav|gaə_f fi_hŋ nə_h si_hŋ mhɔgnə mlwa_f nə pe_h m gaə_fkə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460525.wav|nə le_h mnɔ_lm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460527.wav|gaə_f fi_hŋ nə_h ghə_h mla_r tə kəŋgnə ghɔm gɛ sa_h' ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460533.wav|mo pɔm nə_h pə_h si_f mnɛ_l.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460534.wav|pu dʉ' mtəm (turbines) a_h sopnyə tə_h te_h mɔk la_rtre_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460535.wav|ba_f khətʉɔ_r də_h mɔk la_rtre_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460536.wav|a_h bə_h wa_hp le_h khʉɔ tə_h bwa gə ta_fm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460537.wav|pu_h jo_h mətwa_f hə_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460546.wav|gaə_f wə_h cə_hŋ ŋwa_l'nyə_l wi_hm mə_hsi_hŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460547.wav|ti_hsuŋ yəŋ cʉ_h m gaə_fkə_l mtsʉ_h' ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460549.wav|e_h cwətə_h jɔ nɔmgwi to' dʉ_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460552.wav|ka_lp sɔ'ɔ bə_f shə_h mcʉ_hm nə_h to_r' cə_hŋtə_h shwə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460558.wav|"po_r cwətə nyaptə_h po_rtsə bɔ awɛ, pu_h ka' tyɛ' cwɔ' mlu'."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460559.wav|mbwɔ_hk hɔgnə lwa_f bə kʉ_hʉ_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460561.wav|tə_h mfa_rla_l pe_h dzʉtʉɔ' tɔm nwə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460569.wav|a_h bə_h e_h jyə nə_h fɛ jɛghɔm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460570.wav|gɛ_lla_l'tə_l yɔ_hk bə mjwi_r.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460571.wav|po_h fi_hŋ tsə_htso_r bʉ_h' guŋ a ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460572.wav|si_h_hŋ wɔ_hkpə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460579.wav|a_h wə cə_hŋ ghə_h cə_hŋ nə_h ju_h' nwə nə tə_hm cɛ_h bi_r ŋka_fp.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460582.wav|dhə_l mlwa_f bə kʉ_hʉ_h ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460585.wav|pəjwi_r ma' gəŋ naə_h ba_f wə_hlə_h kyɛ'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460587.wav|"pu_h de_h yə jʉm pə_hpuŋ, də_h bi_lkʉɔ_r ntu_l."|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460593.wav|nə_h cyə_rtə lə mə_htwa_f gɔ_r mghɛ və_l tiŋtə tə_h pṵ nə_h ta_fm mə_hjyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460594.wav|po_htsə_h po_r cʉ_hm ki_lsi_lm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460595.wav|ha_h bi_h i_h.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460596.wav|wa_hp tsʉ_h' ne.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460597.wav|gha_hmtə_l mkɔ la_h'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460598.wav|nə_h ha_hpnyə ntʉɔ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460599.wav|mka_hkcyɔ_h nə_h lwɔ_l' mnɔ_lm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460600.wav|pu_h bə_h ku_hŋ sa'shɛ lə_h ja'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460601.wav|vʉ_f ŋka_rm.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460602.wav|bu_hŋ mtsʉ_h' ka_f.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460610.wav|tə_h da'gaə_h a_h bə_h a_h tʉɔ nə_h pə_lm mtʉɔ_f dəm mə_rshyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460611.wav|pu_h nə_h lə_h cɛnyə mə_fsi_hŋ bə_h gʉɔ_l jyə sa_l' tɛ'.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460612.wav|mŋaknyə.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460613.wav|po_h ghə_l tsə_htsʉ_f tə mgwɛ_r a ?|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460625.wav|pə_h gɔ zhi_h'tə_h msəku nə_h nwɔ'tə mə_rsiŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460628.wav|nɔk bə_h nɔm cwəpu_hŋ.|1|bbj
+dataset_bbj/wav/common_voice_bbj_41460629.wav|mko_r dyə_h.|1|bbj
