@@ -558,7 +558,8 @@ git commit -m "snapshot: before experiment"
 git tag before-<description>
 ```
 
-Les datasets, checkpoints, logs volumineux et secrets ne doivent pas être poussés dans Git. Utiliser un stockage externe ou Git LFS si nécessaire.
+Les datasets, checkpoints et logs sont très volumineux et ne sont pas oussés dans Git.
+Selon la politique de Mozilla common voice, nous ne sommes pas autorisés à publier les audios (issus des datasets) des personnes ayant participées au projet de collecte de voix. Pour plus d'informations, veuillez consulter le site : https://mozilladatacollective.com/datasets .
 
 ## Limites connues
 
@@ -571,15 +572,9 @@ Les datasets, checkpoints, logs volumineux et secrets ne doivent pas être pouss
 - Le script `train_ms.py` est le lanceur principal conservé dans cette archive.
 - L’inférence et l’évaluation doivent utiliser des checkpoints explicitement identifiés et des textes de test conservés.
 
-## Provenance
 
-Cette version provient de l’archive utilisateur :
 
-```text
-vits-gnn_prototype3.zip
-SHA-256 : c5d2aa923b2714b3e1ed4cdcbedacc3fbe2a4a5ba7b543762c176f8332ecd20c
-```
-
+  
 Le prototype est basé sur VITS. Les références publiques utilisées sont indiquées ci-dessous.
 
 ## Références
@@ -589,3 +584,4 @@ Le prototype est basé sur VITS. Les références publiques utilisées sont indi
 - spaCy : https://spacy.io/
 - PyTorch Geometric : https://pytorch-geometric.readthedocs.io/
 - Article VITS : https://arxiv.org/abs/2106.06103
+- Dataset for low ressources languages (as ghomala'): https://mozilladatacollective.com/datasets
