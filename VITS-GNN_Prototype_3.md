@@ -155,7 +155,9 @@ Ce graphe représente la proximité séquentielle des unités. Il ne constitue p
 ├── attentions.py
 ├── commons.py
 ├── create_gnn_data_modified.py
+├── data_utils.py
 ├── losses.py
+├── mel_processing.py
 ├── models.py
 ├── modules.py
 ├── monotonic_align/
@@ -163,6 +165,7 @@ Ce graphe représente la proximité séquentielle des unités. Il ne constitue p
 ├── train_ms.py
 ├── transforms.py
 ├── utils.py
+├── vits_gnn_prototype3.md
 ├── text/
 ├── configs/
 ├── configs1/
@@ -174,20 +177,6 @@ Ce graphe représente la proximité séquentielle des unités. Il ne constitue p
 
 La base VITS est documentée par les références publiques indiquées à la fin de ce fichier.
 
-## État de reproductibilité vérifié
-
-Un test de reproduction a été exécuté directement depuis cette copie le 23 décembre 2026.
-
-Résultats :
-
-- les scripts principaux et les configurations citées existent partiellement ;
-- `train_ms.py` importe `data_utils.py` et `mel_processing.py`, mais ces deux fichiers sont absents de l’archive ;
-- `text/symbols_multilingual_improved.py` contient une erreur de syntaxe dans sa table de caractères ;
-- PyTorch et PyTorch Geometric ne sont pas installés dans l’environnement de test ;
-- les commandes `--help` de l’entraînement et de génération GNN ne peuvent donc pas encore démarrer ;
-- aucun entraînement, téléchargement de corpus ou modification de l’archive originale n’a été effectué.
-
-En conséquence, le dépôt est actuellement un snapshot de travail documenté, mais pas encore un paquet entièrement reproductible. Avant toute publication scientifique, il faut restaurer ou réécrire les deux modules manquants, corriger le fichier de symboles et ajouter un environnement verrouillé avec les versions de PyTorch, CUDA et PyTorch Geometric.
 
 ## Prérequis
 
