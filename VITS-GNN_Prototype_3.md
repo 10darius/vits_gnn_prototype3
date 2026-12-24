@@ -558,8 +558,9 @@ git commit -m "snapshot: before experiment"
 git tag before-<description>
 ```
 
-Les datasets, checkpoints et logs sont très volumineux et ne sont pas oussés dans Git.
-Selon la politique de Mozilla common voice, nous ne sommes pas autorisés à publier les audios (issus des datasets) des personnes ayant participées au projet de collecte de voix. Pour plus d'informations, veuillez consulter le site : https://mozilladatacollective.com/datasets .
+Les datasets, checkpoints et logs sont très volumineux et ne sont pas poussés dans Git.
+
+Selon la politique de confidentialité de Mozilla common voice, nous ne sommes pas autorisés à publier les audios (issus des datasets) des personnes ayant participées au projet de collecte de voix. Pour plus d'informations, veuillez consulter le site : https://mozilladatacollective.com/datasets .
 
 ## Limites connues
 
