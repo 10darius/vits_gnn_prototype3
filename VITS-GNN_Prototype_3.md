@@ -4,7 +4,7 @@ VITS-GNN Prototype 3 est une extension expérimentale de VITS pour étudier l’
 
 Le prototype ajoute un module GNN optionnel dans l’encodeur textuel de VITS. Il prend en charge des expériences en anglais, français et Ghomala’, avec des graphes de dépendances syntaxiques pour les langues disposant d’un modèle spaCy et des graphes séquentiels pour les langues peu dotées.
 
-Cette copie contient le code expérimental, les configurations, les scripts de préparation et une partie des données graphiques déjà produites. Les corpus audio complets, les environnements Python et les gros checkpoints ne sont pas inclus dans le dépôt Git. La vérification de reproductibilité du 23 décembre 2026 a toutefois détecté deux modules Python requis mais absents de cette archive : `data_utils.py` et `mel_processing.py`. L’entraînement ne peut donc pas encore être relancé à partir de cette copie seule.
+Cette copie contient le code expérimental, les configurations, les scripts de préparation et une partie des données graphiques déjà produites. Les corpus audio complets, les environnements Python et les gros checkpoints ne sont pas inclus dans le dépôt Git.
 
 ## Objectif
 
